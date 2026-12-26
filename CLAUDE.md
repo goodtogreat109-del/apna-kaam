@@ -15,3 +15,4 @@ Working repository for templates, instructions and Claude skills. It holds text,
 - **Legal terms:** the user knows CPC, PPC, Cr.P.C. and land law well. Use the proper terms without explaining them, except in content written for the public.
 - **Confidentiality:** never commit case files, witness statements, CNICs, phone numbers, residents' payment details, or real people's fards or deeds. Git keeps old versions even after deletion. Use blank templates or invented examples.
 - **Publishing:** never upload, publish, schedule or edit anything on YouTube or social media without the user's clear approval of that exact item.
+- **Safety:** never install, run or use anything with a known risk: unsigned installers, security warnings, unclear owner or licence, non-commercial licences for channel work, or a blocked safety check. Do not work around a warning. Tell the user the risk in plain words and offer a safe alternative. The "Do not use" list is in `VIDEO-TOOLKIT.md`.
