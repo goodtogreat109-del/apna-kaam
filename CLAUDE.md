@@ -4,6 +4,8 @@ Working repository for templates, instructions and Claude skills. It holds text,
 
 ## Layout
 - `.claude/skills/propertyplans-video/`: prepares video packages for the PropertyPlans YouTube channel (Pakistani land and property matters).
+- `.claude/skills/propertyplans-thumbnail/`: makes finished thumbnails, and installs the Urdu font (`install-font.sh`). Use it before making any file with Urdu text.
+- `VIDEO-TOOLKIT.md`: the video and thumbnail tools chosen for the channel, with licences.
 - `videos/<yyyy-mm-dd>-<short-topic>/`: finished video packages, one folder per video. Create it when first needed.
 
 ## Rules

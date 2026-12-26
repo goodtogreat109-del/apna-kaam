@@ -36,7 +36,7 @@ Audience: ordinary landowners, buyers and heirs in Pakistan, mostly Punjab. They
 
 ## Thumbnail
 - 3 options. Each: Urdu text of 2 to 5 words, the picture idea, and the colours. Text must be readable on a phone and must not repeat the title.
-- Urdu text is always **Jameel Noori Nastaleeq**. AI image tools usually misdraw Urdu, so generate the picture without text and add the text afterwards in that font.
+- Urdu text is always **Jameel Noori Nastaleeq**. AI image tools usually misdraw Urdu, so generate the picture without text and add the text afterwards in that font. Use the `propertyplans-thumbnail` skill to make the finished image.
 
 ## Deliver
 - Save in `videos/<yyyy-mm-dd>-<short-topic>/`: `script.md` and `details.md` (titles, description, tags, chapters, thumbnails, sources with date checked).
